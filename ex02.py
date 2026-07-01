@@ -52,7 +52,6 @@ GIẢI PHÁP SỬA LỖI
 from enum import Enum
 
 from fastapi import FastAPI, HTTPException
-from fastapi.testclient import TestClient
 from pydantic import BaseModel
 
 app = FastAPI()
